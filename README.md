@@ -1,4 +1,5 @@
 # AntiPeepingSystem
+
 QT+python+opencv开发的防偷窥系统
 
 该程序运行需在QT项目使用的python解释器中下载以下内容：
@@ -12,3 +13,5 @@ PySide6                 6.5.3
 
 下载后放在 Windows: C:\Users\<用户名>\.insightface\models\glintr100\glintr100.onnx（det_10g.onnx）中
 #同文件目录下
+=======
+QT+python开发的防偷窥系统
