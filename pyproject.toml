@@ -2,4 +2,4 @@
 name = "PySide Project"
 
 [tool.pyside6-project]
-files = ["alert_dialog.py", "alert_dialog.ui", "main.py", "mainwindow.py", "mainwindow.ui", "monitor.py", "yolo_thread.py"]
+files = ["alert_dialog.py", "alert_dialog.ui", "main.py", "mainwindow.py", "mainwindow.ui", "monitor.py", "train_yolov8.py", "yolo_thread.py"]
